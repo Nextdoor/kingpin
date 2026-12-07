@@ -35,7 +35,7 @@ dependencies = [
     # kingpin.actors.aws.*
     "boto3==1.44.3",
     # snake_case to CamelCase conversion (S3 actor)
-    "inflection==0.5.1",
+    "inflection==0.6.1",
 ]
 dynamic = [
     "version",
