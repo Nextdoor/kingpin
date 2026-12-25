@@ -789,7 +789,7 @@ class Stack(CloudFormationBaseActor):
 
     **NoEcho Parameters**
 
-    If your CFN stack takes a Password as a parameter or any other value thats
+    If your CFN stack takes a Password as a parameter or any other value that's
     secret and you set `NoEcho: True` on that parameter, Kingpin will be unable
     to diff it and compare whether or not the desired setting matches whats in
     Amazon. A warning will be thrown, and the rest of the actor will continue

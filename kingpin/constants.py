@@ -26,7 +26,7 @@ class StringCompareBase:
 class STATE(StringCompareBase):
     """Meta class to identify the desired state for a resource.
 
-    Simple tester for 'present' or 'absent' on actors. Used for any actor thats
+    Simple tester for 'present' or 'absent' on actors. Used for any actor that's
     idempotent and used to ensure some state of a resource.
     """
 
