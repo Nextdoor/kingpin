@@ -454,7 +454,7 @@ class Async(BaseGroupActor):
 
         # Now, if there are exceptions in the list, we generate the appropriate
         # exception type (recoverable vs unrecoverable), and raise it up the
-        # stack. The individual exceptions are swallowed here, but thats OK
+        # stack. The individual exceptions are swallowed here, but that's OK
         # because the BaseActor for each of the acts that failed has already
         # handled printing out the log message with the failure.
         if errors:

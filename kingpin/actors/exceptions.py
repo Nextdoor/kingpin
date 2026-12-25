@@ -19,7 +19,7 @@ class RecoverableActorFailure(ActorException):
     it was an expected and/or acceptable failure.
 
     This should be used for exceptions that are somewhat normal ... for
-    example, trying to delete a ServerArray thats already gone.
+    example, trying to delete a ServerArray that's already gone.
     """
 
 
@@ -47,7 +47,7 @@ class InvalidOptions(UnrecoverableActorFailure):
     """Invalid option arguments passed into the Actor object.
 
     This can be used both for the actual options dict passed into the actor,
-    as well as if a the wrong options were used when connecting to a remote
+    as well as if the wrong options were used when connecting to a remote
     API.
     """
 

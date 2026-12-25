@@ -71,7 +71,7 @@ class AWSBaseActor(base.BaseActor):
         # keys in the environment (either for the purposes of a unit test, or
         # because they wanted to), we use those values.
         #
-        # Note: these get defualted to None in aws_settings if they are not
+        # Note: these get defaulted to None in aws_settings if they are not
         # found which will tell boto3 to fallback to default behavior.
         boto3_client_kwargs = {}
         boto3_client_kwargs["aws_access_key_id"] = aws_settings.AWS_ACCESS_KEY_ID

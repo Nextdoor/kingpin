@@ -62,7 +62,7 @@ def validate(config: dict | list) -> None:
         None: if all is well
 
     Raises:
-        Execption if something went wrong.
+        Exception if something went wrong.
     """
     try:
         return jsonschema.validate(config, SCHEMA_1_0)

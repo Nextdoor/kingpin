@@ -47,7 +47,7 @@ class TestIAMBaseActor(unittest.IsolatedAsyncioTestCase):
 
         # Pretend like we're a more full featured actor (User/Group/Role) that
         # has inline policies. This could be abstracted differently by making
-        # another BaseActor for Users/Groups/Roles thats separate from
+        # another BaseActor for Users/Groups/Roles that's separate from
         # InstanceProfiles -- but for now this will do.
         self.actor._parse_inline_policies(self.actor.option("inline_policies"))
 
