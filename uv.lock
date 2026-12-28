@@ -418,11 +418,11 @@ wheels = [
 
 [[package]]
 name = "jsonpickle"
-version = "4.1.4"
+version = "5.0.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/c2/37/95fb728a57b0b17864041daea006bbedd9765e8030755e4ca84ba20ae137/jsonpickle-4.1.4.tar.gz", hash = "sha256:8adf24cca611809b55ff5ed2ace850e1a3e4370dad5d363df71569b8f46c9645", size = 317936, upload-time = "2026-10-15T15:16:53.184Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8d/e2/b379057eab8f3b16cac331ebd14a7988c1107d1e9e68455d0c9598628e1c/jsonpickle-5.0.0.tar.gz", hash = "sha256:0e864012ed012b4d5b5c72ec54f8aceabe978f2e410046f5cfa7b6d7eaf8551e", size = 347046, upload-time = "2026-12-27T21:48:35.306Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c9/25/7fc775e2c25d5484a1333bb2d3d59adf024438dee1ff416675293fb6ea75/jsonpickle-4.1.4-py3-none-any.whl", hash = "sha256:c46024ba4acd8adb9a8b8485d074e141cbfacafe334c2aa982e5b32efabc2f0e", size = 47763, upload-time = "2026-10-15T15:16:51.794Z" },
+    { url = "https://files.pythonhosted.org/packages/45/6b/70eebb9651ac0019b4ec54cbe0ea8296b2d33b6e34a744ae5f6b439da077/jsonpickle-5.0.0-py3-none-any.whl", hash = "sha256:792063dc3ef20c2b7e121b66b222e3dac3dbdc487085707a559535111cee696a", size = 56739, upload-time = "2026-12-27T21:48:33.819Z" },
 ]
 
 [[package]]
@@ -496,7 +496,7 @@ requires-dist = [
     { name = "boto3", specifier = "==1.45.5" },
     { name = "cfn-flip", specifier = "==1.3.0" },
     { name = "inflection", specifier = "==0.6.1" },
-    { name = "jsonpickle", specifier = "==4.1.4" },
+    { name = "jsonpickle", specifier = "==5.0.0" },
     { name = "jsonschema", specifier = ">=3.0.0,<5.0.0" },
     { name = "rainbow-logging-handler", specifier = "==2.2.2" },
     { name = "sphinx", marker = "extra == 'docs'" },
