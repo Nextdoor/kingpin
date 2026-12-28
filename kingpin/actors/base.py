@@ -456,7 +456,7 @@ class BaseActor:
         """
         self.log.debug("Beginning")
 
-        # Any exception thats raised by an actors _execute() method will
+        # Any exception that's raised by an actor's _execute() method will
         # automatically cause actor failure and we return right away.
         result = None
 
@@ -504,7 +504,7 @@ class BaseActor:
             # We don't like general exception catch clauses like this, but
             # because actors can be written by third parties and automatically
             # imported, its impossible for us to catch every exception
-            # possible. This is a failsafe thats meant to throw a strong
+            # possible. This is a failsafe that's meant to throw a strong
             # warning.
             log.critical(
                 f"Unexpected exception caught! "

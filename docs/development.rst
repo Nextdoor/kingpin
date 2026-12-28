@@ -205,7 +205,7 @@ Kingpin, and should not be bypassed or ignored.
 ``desc``
 ''''''''
 
-A string describing the stage or action thats occuring. Meant to be human
+A string describing the stage or action that's occurring. Meant to be human
 readable and useful for logging. You do not need to do anything intentinally to
 support this option (it's handled in :py:mod:`~kingpin.actors.base.BaseActor`).
 All logging (when using :ref:`self.log`) are passed through a custom
@@ -214,7 +214,7 @@ All logging (when using :ref:`self.log`) are passed through a custom
 ``dry``
 '''''''
 
-All Actors *must* support a ``dry`` run flag. The codepath thats executed when
+All Actors *must* support a ``dry`` run flag. The codepath that's executed when
 ``_execute()`` is yielded should be as wet as possible without actually making
 any changes. For example, if you have an actor that checks the state of an
 CloudFormaion stack (*hint see*
@@ -228,7 +228,7 @@ compare the desired and actual templates, etc.
 '''''''''''
 
 Your actor can take in custom options (ELB name, Route53 DNS entry name, etc)
-through a dictionary named ``options`` thats passed in to every actor and
+through a dictionary named ``options`` that's passed in to every actor and
 accessible through the :py:mod:`~kingpin.actors.base.BaseActor.option()`
 method. The contents of this dictionary are entirely up to you.
 
@@ -278,7 +278,7 @@ Actors must *not*:
 Actors must:
 
 -  Subclass *kingpin.actors.base.BaseActor*
--  Include ``__author__`` attribute thats a single *string* with the
+-  Include ``__author__`` attribute that's a single *string* with the
    owners listed in it.
 -  Implement a \*\_execute()\* method
 -  Handle as many possible exceptions of third-party libraries as possible
